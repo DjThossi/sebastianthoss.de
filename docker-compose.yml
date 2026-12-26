@@ -15,3 +15,4 @@ services:
     volumes:
       - ./:/var/www
       - ~/.ssh:/root/.ssh
+      - ~/.composer:/root/.composer

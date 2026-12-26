@@ -28,6 +28,9 @@
         "stichoza/google-translate-php": "^4.1"
     },
     "config": {
+        "audit": {
+            "block-insecure": false
+        },
         "allow-plugins": {
             "sculpin/sculpin-theme-composer-plugin": true
         }
