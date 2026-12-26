@@ -5,7 +5,7 @@ use Orbitale\Component\ImageMagick\Command;
 use Orbitale\Component\ImageMagick\ReferenceClasses\Geometry;
 
 //TODO Amend here
-$folderFileName = '2026-sicily';
+$folderFileName = '2026-usa';
 $generatePanoramaOnly = false;
 $generateBothImages = true;
 $imageGenerationOnly = false;
