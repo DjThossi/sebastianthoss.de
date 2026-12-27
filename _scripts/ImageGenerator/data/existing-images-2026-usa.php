@@ -5,4 +5,5 @@
   'DSC02881.jpg' => 'DSC02881.jpg',
   'IMG_6138.jpg' => 'IMG_6138.jpg',
   'DSC03256.jpg' => 'DSC03256.jpg',
+  'IMG_6306.jpg' => 'IMG_6306.jpg',
 );
