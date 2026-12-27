@@ -9,4 +9,5 @@
   'IMG_6337.jpg' => 'IMG_6337.jpg',
   'DSC03613.jpg' => 'DSC03613.jpg',
   'IMG_6599.jpg' => 'IMG_6599.jpg',
+  'IMG_6609.jpg' => 'IMG_6609.jpg',
 );
