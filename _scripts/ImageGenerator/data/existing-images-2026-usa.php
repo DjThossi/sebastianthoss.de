@@ -12,4 +12,5 @@
   'IMG_6620.jpg' => 'IMG_6620.jpg',
   'IMG_6744.jpg' => 'IMG_6744.jpg',
   'IMG_6805.jpg' => 'IMG_6805.jpg',
+  'IMG_6950.jpg' => 'IMG_6950.jpg',
 );
