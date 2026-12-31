@@ -315,4 +315,16 @@ permalink: sitemap.xml
     <url>
         <loc>{{ site.url }}/en/travelblog/2026-sicily/page/2/</loc>
     </url>
+
+    <url>
+        <loc>{{ site.url }}/en/travelblog/2026-usa/photos/</loc>
+    </url>
+    <url>
+        <loc>{{ site.url }}/en/travelblog/2026-usa/</loc>
+    </url>
+    {% for page in 2..3 %}
+        <url>
+            <loc>{{ site.url }}/en/travelblog/2026-usa/page/{{ page }}/</loc>
+        </url>
+    {% endfor %}
 </urlset>

@@ -58,10 +58,10 @@ Ergebnis: Der erste Post ist live, der Trip ist im Menü und in der Sitemap.
 ## Etappe 4: Englische Fassung
 Verantwortlich: Kiro, Nutzer prüft. Startet nach Etappe 2, sinnvoll nach Etappe 3, weil Menü und Sitemap dort entstehen (R7.1).
 
-- [ ] 4.1 Übersetzung der 23 Posts direkt nach `source/_travelblog/` (R7.2, R7.3). Das bestehende Script `translateReiseblogToTravelblog.php` wird dafür angepasst oder neu parametrisiert, ohne die Logik für alte Trips zu ändern.
-- [ ] 4.2 Englische Trip-Seiten `source/en/travelblog/2026-usa/index.html` und `photos.html.twig`, Menüpunkt "2026 USA" in `english.html.twig`, Sitemap-Einträge (R7.4).
-- [ ] 4.3 Nutzer prüft eine Stichprobe (Pointen, Eigennamen, Maßeinheiten wie Meilen und Fahrenheit, R7.5).
-- [ ] 4.4 Prod bauen, prüfen und committen (auf Auftrag).
+- [x] 4.1 Übersetzung der 23 Posts direkt nach `source/_travelblog/` (R7.2, R7.3). Das bestehende Script `translateReiseblogToTravelblog.php` wird dafür angepasst oder neu parametrisiert, ohne die Logik für alte Trips zu ändern.
+- [x] 4.2 Englische Trip-Seiten `source/en/travelblog/2026-usa/index.html` und `photos.html.twig`, Menüpunkt "2026 USA" in `english.html.twig`, Sitemap-Einträge (R7.4).
+- [x] 4.3 Nutzer prüft eine Stichprobe (Pointen, Eigennamen, Maßeinheiten wie Meilen und Fahrenheit, R7.5).
+- [x] 4.4 Prod bauen, prüfen und committen (auf Auftrag).
 
 Ergebnis: Alle Posts liegen auch unter `/en/travelblog/...`.
 
