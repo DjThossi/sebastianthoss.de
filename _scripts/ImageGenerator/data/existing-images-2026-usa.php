@@ -33,4 +33,5 @@
   'IMG_9614.jpg' => 'IMG_9614.jpg',
   'DSC06190.jpg' => 'DSC06190.jpg',
   'IMG_7966.jpg' => 'IMG_7966.jpg',
+  'IMG_7979.jpg' => 'IMG_7979.jpg',
 );
