@@ -30,4 +30,7 @@
   'IMG_7814.jpg' => 'IMG_7814.jpg',
   'IMG_7889.jpg' => 'IMG_7889.jpg',
   'IMG_7908.jpg' => 'IMG_7908.jpg',
+  'IMG_9614.jpg' => 'IMG_9614.jpg',
+  'DSC06190.jpg' => 'DSC06190.jpg',
+  'IMG_7966.jpg' => 'IMG_7966.jpg',
 );
