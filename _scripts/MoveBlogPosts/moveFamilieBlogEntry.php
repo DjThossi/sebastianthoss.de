@@ -1,6 +1,6 @@
 <?php
 
-$targetCategory = '2026-sizilien';
+$targetCategory = '2026-usa';
 
 function readFiles($directory) {
     $excludedFiles = ['.', '..', '.gitkeep'];

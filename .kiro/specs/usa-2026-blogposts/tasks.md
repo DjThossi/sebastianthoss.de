@@ -28,25 +28,25 @@ Ergebnis: 23 Posts unter `/familie/`, lokal gebaut, nicht committet. Kiro meldet
 ## Etappe 2: Nutzer setzt Bilder ein und prüft die Texte
 Verantwortlich: Nutzer. Kiro hilft nur auf Zuruf.
 
-- [ ] 2.1 Eigene Fotos mit `make scripts-image-generator` erzeugen. Dabei legt der Generator sie in `source/assets/img/blog/2026-usa/` und `.../small/` ab und ergänzt `2026-usa.csv`.
-- [ ] 2.2 In jedem Post das Overview-Bild und die weiteren Bilder austauschen und die `alt`-Texte ausfüllen. Das Headline-Bild je Post ersetzen.
-- [ ] 2.3 Alle Texte lesen und korrigieren. Stellen, die du ändern willst, kannst du Kiro nennen.
-- [ ] 2.4 Bei Bedarf Kiro rufen: Bild-Abstände nachziehen, Texte kürzen oder teilen, Zusammenlegungen ändern.
-- [ ] 2.5 Browser-Check der fertigen Posts unter `/familie/`.
+- [x] 2.1 Eigene Fotos mit `make scripts-image-generator` erzeugen. Dabei legt der Generator sie in `source/assets/img/blog/2026-usa/` und `.../small/` ab und ergänzt `2026-usa.csv`.
+- [x] 2.2 In jedem Post das Overview-Bild und die weiteren Bilder austauschen und die `alt`-Texte ausfüllen. Das Headline-Bild je Post ersetzen.
+- [x] 2.3 Alle Texte lesen und korrigieren. Stellen, die du ändern willst, kannst du Kiro nennen.
+- [x] 2.4 Bei Bedarf Kiro rufen: Bild-Abstände nachziehen, Texte kürzen oder teilen, Zusammenlegungen ändern.
+- [x] 2.5 Browser-Check der fertigen Posts unter `/familie/`.
 
 Ergebnis: Alle Posts in `_familie` sind inhaltlich und bildlich fertig.
 
 ## Etappe 3: Commit und erster Umzug mit Trip-Einführung
 Verantwortlich: Kiro und Nutzer gemeinsam. Commits nur nach ausdrücklichem Auftrag (N1).
 
-- [ ] 3.1 Alles committen, was zu den fertigen Familie-Posts gehört (Posts, Bilder, CSV, Template). Commit-Nachricht nach Muster der Historie, z. B. "USA 2026".
-- [ ] 3.2 Trip-Einführung vorbereiten (R6.1):
+- [x] 3.1 Alles committen, was zu den fertigen Familie-Posts gehört (Posts, Bilder, CSV, Template). Commit-Nachricht nach Muster der Historie, z. B. "USA 2026".
+- [x] 3.2 Trip-Einführung vorbereiten (R6.1):
   - `$targetCategory = '2026-usa'` im Move-Script `_scripts/MoveBlogPosts/moveFamilieBlogEntry.php`.
   - Menüpunkt "2026 USA" in `source/_layouts/german.html.twig`.
   - `source/de/reiseblog/2026-usa/index.html` und `fotos.html.twig` (nach Vorlage `2026-sizilien`).
   - Einträge in `source/sitemap.xml.twig`.
-- [ ] 3.3 Den ersten Post verschieben: `make scripts-move-blog-posts` (der Aufruf von `takeItLive.sh` in `run.sh` ist derzeit auskommentiert, der Nutzer entscheidet, ob er ihn nutzt).
-- [ ] 3.4 Prod bauen (`make generate-prod`) und prüfen:
+- [x] 3.3 Den ersten Post verschieben: `make scripts-move-blog-posts` (der Aufruf von `takeItLive.sh` in `run.sh` ist derzeit auskommentiert, der Nutzer entscheidet, ob er ihn nutzt).
+- [x] 3.4 Prod bauen (`make generate-prod`) und prüfen:
   - Der Post erscheint unter `/de/reiseblog/2026/09/11/...`.
   - Die Übersicht `/de/reiseblog/2026-usa/`, das Menü und die Fotoseite funktionieren.
   - Die Sitemap enthält die neuen Einträge.
