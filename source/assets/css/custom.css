@@ -113,3 +113,24 @@ img#smestItLogo {
 .margin-top-5 {margin-top: 5px;}
 .margin-top-10 {margin-top: 10px;}
 .margin-top-15 {margin-top: 15px;}
+
+/* Same frame and centering for videos as for img.img-bordered / img.img-center in app.css */
+video.img-bordered {
+    padding: 3px !important;
+    border: solid 1px #eee !important;
+}
+
+video.img-center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Shown about 35% smaller than its natural width (406px) */
+video.video-small {
+    max-width: 240px;
+}
+
+.video-caption {
+    margin-top: 5px;
+    text-align: center;
+}
