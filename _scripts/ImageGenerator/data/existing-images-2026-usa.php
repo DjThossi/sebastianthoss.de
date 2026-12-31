@@ -24,4 +24,6 @@
   'IMG_9413.jpg' => 'IMG_9413.jpg',
   'IMG_7650.jpg' => 'IMG_7650.jpg',
   'IMG_7675.jpg' => 'IMG_7675.jpg',
+  'IMG_7684.jpg' => 'IMG_7684.jpg',
+  'DSC05479.jpg' => 'DSC05479.jpg',
 );
