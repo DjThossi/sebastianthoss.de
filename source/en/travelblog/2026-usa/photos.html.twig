@@ -30,6 +30,7 @@ js:
 
 <!-- Six Columns -->
 <div class="container content">
+    <div class="headline"><h2>All photos</h2></div>
 
     <div class="row margin-bottom-30">
         {% set images =  source('imageData/2026-usa.csv')|split(", ")|reverse %}
@@ -49,3 +50,66 @@ js:
 
 </div>
 <!-- End Six Columns -->
+
+<!-- Panoramas -->
+<div class="container content">
+    <div class="headline"><h2>Panoramas</h2></div>
+    <p>The header images from the blog posts, in the order of the trip.</p>
+
+    {% set panoramas = [
+        {file: 'san-francisco', title: 'The San Francisco skyline'},
+        {file: 'sfo-sunrise', title: 'Sunrise over the bay of San Francisco'},
+        {file: 'golden-gate-bridge', title: 'The Golden Gate Bridge'},
+        {file: 'sequoia-national-park', title: 'Sequoia National Park'},
+        {file: 'squirrel', title: 'A chipmunk in a play of sun and shadow'},
+        {file: 'train', title: 'A freight train between Atwater and Merced'},
+        {file: 'jamestown-california', title: 'Jamestown, California'},
+        {file: 'clouds', title: 'Clouds over Interstate 80'},
+        {file: 'goat-rock-beach', title: 'Goat Rock Beach in California'},
+        {file: 'banana-slug', title: 'Banana slug'},
+        {file: 'elche', title: 'Elk'},
+        {file: 'mount-mc-loughlin', title: 'Mount McLoughlin in the distance'},
+        {file: 'crater-lake', title: 'Crater Lake in Oregon'},
+        {file: 'paulina-national-park', title: 'On top of Paulina Peak'},
+        {file: 'sweet-corn', title: 'Colorful corn. Really pretty'},
+        {file: 'mount-hood', title: 'Mount Hood in Oregon'},
+        {file: 'columbia-river', title: 'The Columbia River, Washington on the left and Oregon on the right'},
+        {file: 'sunset-long-beach', title: 'Sunset on the beach in Long Beach, Washington'},
+        {file: 'dalienfarm', title: 'The dahlia farm where we went for a walk'},
+        {file: 'seattle-skyline', title: 'The Seattle skyline with a ferry in the foreground'},
+        {file: 'orcas', title: 'Three orcas, one of them even jumping'},
+        {file: 'sea-airport-view', title: 'The view into the distance from Seattle airport'}
+    ] %}
+
+    <div class="row margin-bottom-30">
+        {% for panorama in panoramas %}
+            <div class="col-sm-6 sm-margin-bottom-30 panorama-thumb">
+                <a href="{{ site.url }}/assets/img/blog/2026-usa/{{ panorama.file }}.jpg" rel="gallery-panorama" class="fancybox img-hover-v1" title="{{ panorama.title }}">
+                    <span><img class="img-responsive" src="{{ site.url }}/assets/img/blog/2026-usa/small-panorama/{{ panorama.file }}.jpg" alt="{{ panorama.title }}"></span>
+                </a>
+            </div>
+            {% if loop.index % 2 == 0 and not loop.last %}
+                </div>
+                <div class="row margin-bottom-30">
+            {% endif %}
+        {% endfor %}
+    </div>
+</div>
+<!-- End Panoramas -->
+
+<!-- Video -->
+<div class="container content">
+    <div class="headline"><h2>Video of the Burst Pipe</h2></div>
+    <div class="row margin-bottom-30">
+        <div class="col-md-6 col-md-offset-3">
+            <div class="box-shadow shadow-effect-3">
+                <video class="img-responsive img-center img-bordered video-small" controls preload="metadata" playsinline
+                       poster="{{ site.url }}/assets/img/blog/2026-usa/IMG_9261_poster.jpg">
+                    <source src="{{ site.url }}/assets/img/blog/2026-usa/IMG_9261_web.mp4" type="video/mp4">
+                </video>
+            </div>
+            <p class="video-caption"><small>The leaky water pipeline at the trail to Toketee Falls in Oregon, on the morning of 09/25/2026. Make sure to turn the sound on! 🤣🤣🤣🤣</small></p>
+        </div>
+    </div>
+</div>
+<!-- End Video -->

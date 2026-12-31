@@ -30,6 +30,7 @@ js:
 
 <!-- Six Columns -->
 <div class="container content">
+    <div class="headline"><h2>Alle Fotos</h2></div>
 
     <div class="row margin-bottom-30">
         {% set images =  source('imageData/2026-usa.csv')|split(", ")|reverse %}
@@ -47,5 +48,61 @@ js:
         {% endfor %}
     </div>
 
+<!-- Panoramas -->
+    <div class="headline"><h2>Panoramen</h2></div>
+    <p>Die Titelbilder aus den Blogposts, in der Reihenfolge der Reise.</p>
+
+    {% set panoramas = [
+        {file: 'san-francisco', title: 'Die Skyline von San Francisco'},
+        {file: 'sfo-sunrise', title: 'Sonnenaufgang über der Bucht von San Francisco'},
+        {file: 'golden-gate-bridge', title: 'Die Golden Gate Bridge'},
+        {file: 'sequoia-national-park', title: 'Sequoia-Nationalpark'},
+        {file: 'squirrel', title: 'Ein Streifenhörnchen im Spiel von Sonne und Schatten'},
+        {file: 'train', title: 'Ein Güterzug zwischen Atwater und Merced'},
+        {file: 'jamestown-california', title: 'Jamestown, Kalifornien'},
+        {file: 'clouds', title: 'Wolken über der Interstate 80'},
+        {file: 'goat-rock-beach', title: 'Goat Rock Beach in Kalifornien'},
+        {file: 'banana-slug', title: 'Bananennacktschnecke'},
+        {file: 'elche', title: 'Elche'},
+        {file: 'mount-mc-loughlin', title: 'Mount McLoughlin in der Ferne'},
+        {file: 'crater-lake', title: 'Der Crater Lake in Oregon'},
+        {file: 'paulina-national-park', title: 'Oben auf dem Paulina Peak'},
+        {file: 'sweet-corn', title: 'Bunter Mais. Wirklich hübsch'},
+        {file: 'mount-hood', title: 'Mount Hood in Oregon'},
+        {file: 'columbia-river', title: 'Der Columbia River, links Washington und rechts Oregon'},
+        {file: 'sunset-long-beach', title: 'Sonnenuntergang am Strand von Long Beach, Washington'},
+        {file: 'dalienfarm', title: 'Die Dahlienfarm, auf der wir spazieren gingen'},
+        {file: 'seattle-skyline', title: 'Die Skyline von Seattle mit Fähre im Vordergrund'},
+        {file: 'orcas', title: 'Drei Orcas, einer davon springt sogar'},
+        {file: 'sea-airport-view', title: 'Der Blick in die Ferne vom Flughafen Seattle'}
+    ] %}
+
+    <div class="row margin-bottom-30">
+        {% for panorama in panoramas %}
+            <div class="col-sm-6 sm-margin-bottom-30 panorama-thumb">
+                <a href="{{ site.url }}/assets/img/blog/2026-usa/{{ panorama.file }}.jpg" rel="gallery-panorama" class="fancybox img-hover-v1" title="{{ panorama.title }}">
+                    <span><img class="img-responsive" src="{{ site.url }}/assets/img/blog/2026-usa/small-panorama/{{ panorama.file }}.jpg" alt="{{ panorama.title }}"></span>
+                </a>
+            </div>
+            {% if loop.index % 2 == 0 and not loop.last %}
+                </div>
+                <div class="row margin-bottom-30">
+            {% endif %}
+        {% endfor %}
+    </div>
+<!-- End Panoramas -->
+
+    <div class="headline"><h2>Video vom Rohrbruch</h2></div>
+    <div class="row margin-bottom-30">
+        <div class="col-md-6 col-md-offset-3">
+            <div class="box-shadow shadow-effect-3">
+                <video class="img-responsive img-center img-bordered video-small" controls preload="metadata" playsinline
+                       poster="{{ site.url }}/assets/img/blog/2026-usa/IMG_9261_poster.jpg">
+                    <source src="{{ site.url }}/assets/img/blog/2026-usa/IMG_9261_web.mp4" type="video/mp4">
+                </video>
+            </div>
+            <p class="video-caption"><small>Die löchrige Wasserpipeline am Wanderweg zu den Toketee Falls in Oregon, am Morgen des 25.09.2026. Unbedingt den Ton anmachen! 🤣🤣🤣🤣</small></p>
+        </div>
+    </div>
 </div>
-<!-- End Six Columns -->
+<!-- End Video -->

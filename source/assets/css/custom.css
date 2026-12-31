@@ -134,3 +134,10 @@ video.video-small {
     margin-top: 5px;
     text-align: center;
 }
+
+/* Panorama thumbnails on the photo pages: same height for all, cropped to fit */
+.panorama-thumb img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
