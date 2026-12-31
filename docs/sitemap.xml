@@ -1217,6 +1217,75 @@
     </url>
 
             <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/10/03/what-a-ride.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/10/02/orcas-everywhere.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/10/01/hello-seattle.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/30/simply-no-access.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/29/ewww-rain.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/28/fruit-and-more-fruit.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/27/i-just-want-to-eat.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/26/into-the-canyon.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/25/head-in-the-clouds.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/24/something-is-rustling.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/23/a-new-state.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/22/tasty-apple-juice.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/21/avenue-of-the-giants.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/20/off-to-the-coast.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/19/off-to-the-sea.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/18/hello-past.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/17/into-the-underground.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/16/atwater-and-turlock.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/15/up-the-mountain.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/14/off-to-the-national-park.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/13/its-a-daytrip.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/12/welcome-to-merced.html</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026/09/11/9-11-and-departure-day.html</loc>
+        </url>
+            <url>
             <loc>https://www.sebastianthoss.de/en/travelblog/2026/05/10/the-early-bird.html</loc>
         </url>
             <url>
@@ -1508,10 +1577,10 @@
             <loc>https://www.sebastianthoss.de/en/travelblog/2021/06/28/way-too-warm.html</loc>
         </url>
             <url>
-            <loc>https://www.sebastianthoss.de/en/travelblog/2021/06/27/no-access-so-plania.html</loc>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2021/06/27/no-access.html</loc>
         </url>
             <url>
-            <loc>https://www.sebastianthoss.de/en/travelblog/2021/06/27/no-access.html</loc>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2021/06/27/no-access-so-plania.html</loc>
         </url>
             <url>
             <loc>https://www.sebastianthoss.de/en/travelblog/2021/06/26/hike-here-and-there.html</loc>
@@ -2223,6 +2292,12 @@
             <url>
             <loc>https://www.sebastianthoss.de/en/travelblog/page/34/</loc>
         </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/page/35/</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/page/36/</loc>
+        </url>
         <url>
         <loc>https://www.sebastianthoss.de/en/travelblog/2017-asia-oz/photos/</loc>
     </url>
@@ -2343,4 +2418,17 @@
     <url>
         <loc>https://www.sebastianthoss.de/en/travelblog/2026-sicily/page/2/</loc>
     </url>
-</urlset>
+
+    <url>
+        <loc>https://www.sebastianthoss.de/en/travelblog/2026-usa/photos/</loc>
+    </url>
+    <url>
+        <loc>https://www.sebastianthoss.de/en/travelblog/2026-usa/</loc>
+    </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026-usa/page/2/</loc>
+        </url>
+            <url>
+            <loc>https://www.sebastianthoss.de/en/travelblog/2026-usa/page/3/</loc>
+        </url>
+    </urlset>
