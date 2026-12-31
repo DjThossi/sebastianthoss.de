@@ -21,4 +21,5 @@
   'IMG_7302.jpg' => 'IMG_7302.jpg',
   'IMG_9237.jpg' => 'IMG_9237.jpg',
   'IMG_7425.jpg' => 'IMG_7425.jpg',
+  'IMG_9413.jpg' => 'IMG_9413.jpg',
 );
